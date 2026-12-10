@@ -83,3 +83,17 @@
     init();
   }
 })();
+document.addEventListener('click', function (e) {
+  const link = e.target.closest('a[href]');
+  if (!link) return;
+  if (localStorage.getItem('enes_analytics_consent') !== 'yes') return;
+  if (typeof window.gtag !== 'function') return;
+
+  const href = link.getAttribute('href');
+
+  if (/wa\.me\/|api\.whatsapp\.com\/|whatsapp:\/\//i.test(href)) {
+    window.gtag('event', 'whatsapp_click');
+  } else if (/^tel:/i.test(href)) {
+    window.gtag('event', 'phone_click');
+  }
+});
