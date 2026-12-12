@@ -51,3 +51,9 @@ main{padding-top:16px;padding-bottom:24px}
 .fixed{position:static;display:block;margin:12px 16px;text-align:center;font-size:15px;padding:12px 18px}
 footer{padding-bottom:24px}
 }
+
+
+/* 2027 kurumsal renkler — mevcut style.css sonuna ekleyin */
+:root{--enes-navy:#08294d;--enes-red:#cf1425;--enes-light:#f4f5f6}body{background:var(--enes-light);color:var(--enes-navy)}header{background:#fff;color:var(--enes-navy);border-bottom:4px solid var(--enes-red)}header .brand img{object-fit:contain;background:#fff}header nav a:hover{color:var(--enes-red)}.hero{background:var(--enes-navy);color:#fff}.btn{background:var(--enes-red);color:#fff}.btn[href*="wa.me"]{background:#176b43;color:#fff}footer{background:var(--enes-navy);color:#fff;border-top:4px solid var(--enes-red)}.catalogue details{border-color:#d9dfe6}.catalogue summary h2{color:var(--enes-navy)}
+
+header{border-top-color:#08294d}header small,nav a,.card h2,main>h2,.more{color:#08294d}.text-card{border-top-color:#cf1425}.btn:hover{background:#a91020}.btn[href*="wa.me"]:hover{background:#115c31}.catalog-download{margin:24px 0;padding:20px;background:white;border:1px solid #d9dfe6;border-left:5px solid #cf1425;border-radius:12px}.catalog-download h2{margin-top:0}.catalog-download .btn{margin-right:8px} @media(max-width:650px){nav a{background:#f4f5f6}.catalog-download .btn{display:block;text-align:center;margin-right:0}}
