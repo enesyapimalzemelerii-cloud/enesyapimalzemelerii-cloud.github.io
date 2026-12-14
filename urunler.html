@@ -15,7 +15,7 @@
 <style>
    .catalogue{display:grid;gap:16px}.catalogue details{border:1px solid #ccc;border-radius:12px;overflow:hidden;background:#fff;color:#252525}.catalogue summary{cursor:pointer;display:flex;align-items:center;gap:14px;padding:14px;list-style:none}.catalogue summary::after{content:"+";margin-left:auto;font-size:24px}.catalogue details[open] summary::after{content:"−"}.catalogue summary img{width:100px;height:75px;object-fit:cover;border-radius:8px}.catalogue h2{font-size:19px;margin:0}.catalogue small{display:block;color:#555}.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;padding:12px}.product{border:1px solid #ddd;border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:8px}.product h3{font-size:16px;margin:0}.product .btn{margin-top:auto;font-size:13px;text-align:center}.product img{width:100%;aspect-ratio:4/3;object-fit:contain}.no-photo{aspect-ratio:4/3;background:#f1f1f1;display:grid;place-items:center;color:#666;font-size:12px;text-align:center;border-radius:6px}
   </style>
-</head>
+<link href="/favicon.png" rel="icon"/></head>
 <body>
 <header>
 <a class="brand" href="https://enesyapimalzemeleri.com.tr/">
@@ -34,7 +34,7 @@
     </a>
 <a href="urunler.html">
      Ürünler
-    </a>
+    </a><a href="restorasyon-malzemeleri.html">Restorasyon malzemeleri</a>
 <a href="moloz-hafriyat.html">
      Moloz ve hafriyat
     </a>
@@ -57,7 +57,7 @@
     Şantiyenizin ihtiyacına göre ürün, miktar ve teslimat adresini iletin. Ürün çeşitlerini görmek için kategoriyi açın.
    </p>
 <div class="catalogue">
-<details>
+<a class="more" href="kum-agrega.html">Kum ve agrega – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Kum ve agrega" loading="lazy" src="fotograflar/4115.webp"/>
 <div>
@@ -68,29 +68,29 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
+<article class="product" id="perdah-kumu">
 <img alt="Perdah kumu" height="750" loading="lazy" src="fotograflar/perdah-kumu.webp" width="1000"/>
 <h3>
         Perdah kumu
-       </h3>
+       </h3><p>İnce yüzey ve perdah işlerinde kullanılan kum.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Perdah%20kumu%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="kaba-kum">
 <img alt="Kaba kum" height="750" loading="lazy" src="fotograflar/kaba-kum.webp" width="1000"/>
 <h3>
         Kaba kum
-       </h3>
+       </h3><p>Kaba harç ve dolgu işlerinde değerlendirilen kum.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kaba%20kum%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="sap-kumu">
 <img alt="Şap kumu" height="750" loading="lazy" src="fotograflar/sap-kumu.webp" width="1000"/>
 <h3>
         Şap kumu
-       </h3>
+       </h3><p>Zemin şapı harçlarında kullanılan kum.</p>
 <a href="sap-kumu.html">
         Şap kumu çeşitleri ve fiyatları →
        </a>
@@ -98,138 +98,138 @@
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Çuvallı kum ürün fotoğrafı 1" loading="lazy" src="fotograflar/cuvalli-kum-1.webp"/>
+<article class="product" id="cuvalli-kum">
+<img alt="Çuvallı kum" loading="lazy" src="fotograflar/cuvalli-kum-1.webp"/>
 <img alt="Çuvallı kum ürün fotoğrafı 2" loading="lazy" src="fotograflar/cuvalli-kum-2.webp"/>
 <img alt="Çuvallı kum ürün fotoğrafı 3" loading="lazy" src="fotograflar/cuvalli-kum-3.webp"/>
 <img alt="Çuvallı kum ürün fotoğrafı 4" loading="lazy" src="fotograflar/cuvalli-kum-4.webp"/>
 <h3>
         Çuvallı kum
-       </h3>
+       </h3><p>Torbalı taşıma ve küçük miktarlı uygulamalar için kum.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87uvall%C4%B1%20kum%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="silis-kumu">
 <img alt="Silis kumu" loading="lazy" src="fotograflar/silis-kumu.webp"/>
 <h3>
         Silis kumu
-       </h3>
+       </h3><p>Silis içeriğiyle tanımlanan kum; kullanım için tane dağılımı sorulmalıdır.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Silis%20kumu%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="dogalgaz-kumu">
 <img alt="Doğalgaz kumu" height="750" loading="lazy" src="fotograflar/perdah-kumu.webp" width="1000"/>
 <h3>
         Doğalgaz kumu
-       </h3>
+       </h3><p>Doğalgaz hattı çevresindeki dolgu işlerinde şartnameye göre kullanılan kum.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Do%C4%9Falgaz%20kumu%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="micir-1">
 <img alt="Mıcır 1" height="750" loading="lazy" src="fotograflar/micir-1.webp" width="1000"/>
 <h3>
         Mıcır 1
-       </h3>
+       </h3><p>Numara 1 mıcır; tane ölçüsünü teklif sırasında teyit edin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20M%C4%B1c%C4%B1r%201%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Mıcır 2 temsili görsel" loading="lazy" src="fotograflar/micir-2.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="micir-2">
+<img alt="Mıcır 2" loading="lazy" src="fotograflar/micir-2.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Mıcır 2
-       </h3>
+       </h3><p>Numara 2 mıcır; agrega ihtiyacına göre değerlendirilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20M%C4%B1c%C4%B1r%202%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="micir-3">
 <img alt="Mıcır 3" height="750" loading="lazy" src="fotograflar/micir-3.webp" width="1000"/>
 <h3>
         Mıcır 3
-       </h3>
+       </h3><p>Numara 3 mıcır; dolgu ve agrega işlerinde şartnameye göre seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20M%C4%B1c%C4%B1r%203%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="karisik-micir">
 <img alt="Karışık mıcır" height="750" loading="lazy" src="fotograflar/karisik-micir.webp" width="1000"/>
 <h3>
         Karışık mıcır
-       </h3>
+       </h3><p>Farklı tane boyutları içeren kırma taş agregası.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kar%C4%B1%C5%9F%C4%B1k%20m%C4%B1c%C4%B1r%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="tas-tozu">
 <img alt="Taş tozu" loading="lazy" src="fotograflar/tas-tozu.webp"/>
 <h3>
         Taş tozu
-       </h3>
+       </h3><p>Kırma taşın ince taneli ürünü; dolgu ve harç işlerinde değerlendirilebilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Ta%C5%9F%20tozu%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Kaba küfeki temsili görsel" loading="lazy" src="fotograflar/kaba-kufeki.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="kaba-kufeki">
+<img alt="Kaba küfeki" loading="lazy" src="fotograflar/kaba-kufeki.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Kaba küfeki
-       </h3>
+       </h3><p>Küfeki esaslı kaba taneli malzeme; restorasyon şartnamesine göre seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kaba%20k%C3%BCfeki%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="kiremit-irmigi">
 <img alt="Kiremit irmiği" loading="lazy" src="fotograflar/kiremit-irmigi.webp"/>
 <h3>
         Kiremit irmiği
-       </h3>
+       </h3><p>Kırılmış kiremit agregası; geleneksel harçlarda değerlendirilebilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kiremit%20irmi%C4%9Fi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Kiremit tozu temsili görsel" loading="lazy" src="fotograflar/kiremit-tozu.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="kiremit-tozu">
+<img alt="Kiremit tozu" loading="lazy" src="fotograflar/kiremit-tozu.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Kiremit tozu
-       </h3>
+       </h3><p>İnce öğütülmüş kiremit; geleneksel harç bileşeni olarak kullanılabilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kiremit%20tozu%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="mermer-tozu">
 <img alt="Mermer tozu" loading="lazy" src="fotograflar/mermer-tozu.webp"/>
 <h3>
         Mermer tozu
-       </h3>
+       </h3><p>İnce mermer agregası; harç ve yüzey uygulamalarında şartnameye göre seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Mermer%20tozu%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="mozaik-1">
 <img alt="Mozaik 1" loading="lazy" src="fotograflar/mozaik-1.webp"/>
 <h3>
         Mozaik 1
-       </h3>
+       </h3><p>Numara 1 mozaik agregası; tane boyutunu teyit edin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Mozaik%201%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="mozaik-2">
 <img alt="Mozaik 2" loading="lazy" src="fotograflar/mozaik-2.webp"/>
 <h3>
         Mozaik 2
-       </h3>
+       </h3><p>Numara 2 mozaik agregası; tane boyutunu teyit edin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Mozaik%202%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="tugla-ytong-bims.html">Tuğla ve duvar ürünleri – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Tuğla ve duvar ürünleri" loading="lazy" src="fotograflar/3589.webp"/>
 <div>
@@ -240,46 +240,46 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
-<img alt="Tuğla ürün fotoğrafı 1" loading="lazy" src="fotograflar/kilsan-tugla.webp"/>
+<article class="product" id="tugla">
+<img alt="Tuğla" loading="lazy" src="fotograflar/kilsan-tugla.webp"/>
 <h3>
         Tuğla
-       </h3>
+       </h3><p>Duvar örme işlerinde kullanılan tuğla; ölçü ve tür bilgisiyle teklif alın.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Tu%C4%9Fla%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Ytong ürün fotoğrafı 1" loading="lazy" src="fotograflar/ytong-1.webp"/>
+<article class="product" id="ytong">
+<img alt="Ytong" loading="lazy" src="fotograflar/ytong-1.webp"/>
 <img alt="Ytong ürün fotoğrafı 2" loading="lazy" src="fotograflar/ytong-2.webp"/>
 <h3>
         Ytong
-       </h3>
+       </h3><p>Gazbeton duvar blokları; kalınlık ve ölçüye göre teklif alın.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Ytong%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Bims temsili görsel" loading="lazy" src="fotograflar/bims.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="bims">
+<img alt="Bims" loading="lazy" src="fotograflar/bims.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Bims
-       </h3>
+       </h3><p>Hafif agrega esaslı duvar bloğu; ölçü ve boşluk yapısı seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Bims%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="asmolen">
 <img alt="Asmolen" loading="lazy" src="fotograflar/asmolen.webp"/>
 <h3>
         Asmolen
-       </h3>
+       </h3><p>Döşeme sistemlerinde kullanılan dolgu bloğu; proje ölçüsü esas alınır.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Asmolen%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="cimento-kirec.html">Çimento ve kireç – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Çimento" loading="lazy" src="fotograflar/4586.webp"/>
 <div>
@@ -290,77 +290,49 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
-<img alt="Adoçim siyah çimento" height="750" loading="lazy" src="fotograflar/siyah-cimento.webp" width="1000"/>
+<article class="product" id="siyah-cimento">
+<img alt="Siyah çimento" height="750" loading="lazy" src="fotograflar/siyah-cimento.webp" width="1000"/>
 <img alt="Adoçim siyah çimento paletleri" height="750" loading="lazy" src="fotograflar/siyah-cimento-2.webp" width="1000"/>
 <h3>
         Siyah çimento
-       </h3>
+       </h3><p>Gri çimento; harç ve beton işlerinde uygun çimento sınıfı seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Siyah%20%C3%A7imento%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="beyaz-cimento">
 <img alt="Beyaz çimento" loading="lazy" src="fotograflar/beyaz-cimento.webp"/>
 <h3>
         Beyaz çimento
-       </h3>
+       </h3><p>Beyaz renkli çimento; dekoratif ve açık renkli harçlarda değerlendirilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Beyaz%20%C3%A7imento%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Entegre kireç" height="750" loading="lazy" src="fotograflar/kirec.webp" width="1000"/>
+<article class="product" id="kirec">
+<img alt="Kireç" height="750" loading="lazy" src="fotograflar/kirec.webp" width="1000"/>
 <h3>
         Kireç
-       </h3>
+       </h3><p>Kireç esaslı harç ve sıva ihtiyaçları için ürün formunu belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kire%C3%A7%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="alci-cesitleri.html">ABS alçı çeşitleri – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="ABS alçı çeşitleri" loading="lazy" src="fotograflar/6946.webp"/>
 <div>
 <h2>
         ABS alçı çeşitleri
        </h2>
-<small>3 ürün</small>
+<small>5 ürün</small>
 </div>
 </summary>
-<div class="products">
-<article class="product">
-<img alt="ABS sıva alçısı" loading="lazy" src="fotograflar/abs-logo.webp"/>
-<h3>
-        ABS sıva alçısı
-       </h3>
-<a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20ABS%20s%C4%B1va%20al%C3%A7%C4%B1s%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
-        WhatsApp fiyat alın
-       </a>
-</article>
-<article class="product">
-<img alt="ABS saten perdah alçısı" loading="lazy" src="fotograflar/abs-logo.webp"/>
-<h3>
-        ABS saten perdah alçısı
-       </h3>
-<a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20ABS%20saten%20perdah%20al%C3%A7%C4%B1s%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
-        WhatsApp fiyat alın
-       </a>
-</article>
-<article class="product">
-<img alt="Diğer ABS alçı çeşitleri" loading="lazy" src="fotograflar/abs-logo.webp"/>
-<h3>
-        Diğer ABS alçı çeşitleri
-       </h3>
-<a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Di%C4%9Fer%20ABS%20al%C3%A7%C4%B1%20%C3%A7e%C5%9Fitleri%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
-        WhatsApp fiyat alın
-       </a>
-</article>
-</div>
+<div class="products"><article class="product" id="abs-perlitli-siva-alcisi"><img alt="ABS perlitli sıva alçısı" loading="lazy" src="fotograflar/abs-siva-2027.webp"/><h3>ABS perlitli sıva alçısı</h3><p>Perlit katkılı sıva alçısı; iç yüzey sıva işlerinde kullanılır. Ambalaj ağırlığını sipariş öncesinde teyit edin.</p><a class="more" href="siva-alcisi.html">Ürün detayları</a><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20ABS%20perlitli%20s%C4%B1va%20al%C3%A7%C4%B1s%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="abs-saten-perdah-alcisi"><img alt="ABS saten perdah alçısı" loading="lazy" src="fotograflar/abs-saten-2027.webp"/><h3>ABS saten perdah alçısı</h3><p>İç yüzeylerde ince son kat düzeltme için saten alçı. Ambalaj ağırlığını sipariş öncesinde teyit edin.</p><a class="more" href="siva-alcisi.html">Ürün detayları</a><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20ABS%20saten%20perdah%20al%C3%A7%C4%B1s%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="abs-kartonpiyer-alcisi"><img alt="ABS kartonpiyer alçısı" loading="lazy" src="fotograflar/abs-kartonpiyer-2027.webp"/><h3>ABS kartonpiyer alçısı</h3><p>Kartonpiyer ve dekoratif alçı uygulamaları için alçı. Ambalaj ağırlığını sipariş öncesinde teyit edin.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20ABS%20kartonpiyer%20al%C3%A7%C4%B1s%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="abs-alci-plaka-yapistirma-alcisi"><img alt="ABS alçı plaka yapıştırma alçısı" loading="lazy" src="fotograflar/abs-yapistirma-2027.webp"/><h3>ABS alçı plaka yapıştırma alçısı</h3><p>Alçı levhaların uygun yüzeylere yapıştırılmasında kullanılan alçı. Ambalaj ağırlığını sipariş öncesinde teyit edin.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20ABS%20al%C3%A7%C4%B1%20plaka%20yap%C4%B1%C5%9Ft%C4%B1rma%20al%C3%A7%C4%B1s%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="abs-alci-plaka-derz-dolgu-alcisi"><img alt="ABS alçı plaka derz dolgu alçısı" loading="lazy" src="fotograflar/abs-derz-2027.webp"/><h3>ABS alçı plaka derz dolgu alçısı</h3><p>Alçı levha birleşim yerlerinin doldurulmasında kullanılan derz alçısı. Ambalaj ağırlığını sipariş öncesinde teyit edin.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20ABS%20al%C3%A7%C4%B1%20plaka%20derz%20dolgu%20al%C3%A7%C4%B1s%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div>
 </details>
-<details>
+<a class="more" href="alcipan-profilleri.html">Alçıpan ve profiller – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Alçıpan ve profiller" loading="lazy" src="fotograflar/3171.webp"/>
 <div>
@@ -371,140 +343,140 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
+<article class="product" id="beyaz-alcipan">
 <img alt="Beyaz alçıpan" height="900" loading="lazy" src="fotograflar/beyaz-alcipan.webp" width="1200"/>
 <h3>
         Beyaz alçıpan
-       </h3>
+       </h3><p>Standart kuru iç mekân uygulamaları için alçı levha.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Beyaz%20al%C3%A7%C4%B1pan%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="kirmizi-alcipan">
 <img alt="Kırmızı alçıpan" loading="lazy" src="fotograflar/kirmizi-alcipan.webp"/>
 <h3>
         Kırmızı alçıpan
-       </h3>
+       </h3><p>Yangın performansı gerektiren sistemlerde kullanılan levha türü; sistem belgesi esas alınır.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20K%C4%B1rm%C4%B1z%C4%B1%20al%C3%A7%C4%B1pan%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="yesil-alcipan">
 <img alt="Yeşil alçıpan" loading="lazy" src="fotograflar/yesil-alcipan.webp"/>
 <h3>
         Yeşil alçıpan
-       </h3>
+       </h3><p>Nem dayanımı artırılmış alçı levha; su yalıtımı yerine geçmez.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Ye%C5%9Fil%20al%C3%A7%C4%B1pan%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="galvaniz-profil-cesitleri">
 <img alt="Galvaniz profil çeşitleri" loading="lazy" src="fotograflar/galvaniz-profil.webp"/>
 <h3>
         Galvaniz profil çeşitleri
-       </h3>
+       </h3><p>Alçı levha bölme duvar ve tavan sistemleri için galvaniz metal profiller.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Galvaniz%20profil%20%C3%A7e%C5%9Fitleri%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="yalitim-levha.html">Yalıtım ve levha ürünleri – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Yalıtım ve levha ürünleri" loading="lazy" src="fotograflar/4820.webp"/>
 <div>
 <h2>
         Yalıtım ve levha ürünleri
        </h2>
-<small>9 ürün</small>
+<small>10 ürün</small>
 </div>
 </summary>
 <div class="products">
-<article class="product">
-<img alt="OSB levha" height="900" loading="lazy" src="fotograflar/osb-1.webp" width="1200"/>
+<article class="product" id="osb">
+<img alt="OSB" height="900" loading="lazy" src="fotograflar/osb-1.webp" width="1200"/>
 <img alt="OSB levha stokları" height="900" loading="lazy" src="fotograflar/osb-2.webp" width="1200"/>
 <h3>
         OSB
-       </h3>
+       </h3><p>Yönlendirilmiş ahşap yonga levha; kalınlık ve sınıf seçimi gerekir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20OSB%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="İzopak membran" loading="lazy" src="fotograflar/membran.webp"/>
+<article class="product" id="membran">
+<img alt="Membran" loading="lazy" src="fotograflar/membran.webp"/>
 <h3>
         Membran
-       </h3>
+       </h3><p>Su yalıtımında kullanılan membran; tür ve uygulama alanını belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Membran%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="tas-yunu">
 <img alt="Taş yünü" loading="lazy" src="fotograflar/tas-yunu.webp"/>
 <h3>
         Taş yünü
-       </h3>
+       </h3><p>Mineral lif esaslı yalıtım malzemesi; yoğunluk ve kalınlık seçilir.</p><a class="more" href="mantolama-malzemeleri.html">Ürün detayları</a>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Ta%C5%9F%20y%C3%BCn%C3%BC%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Mantolama ürünleri temsili görsel" loading="lazy" src="fotograflar/eps.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="mantolama-urunleri">
+<img alt="Mantolama ürünleri" loading="lazy" src="fotograflar/eps.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Mantolama ürünleri
-       </h3>
+       </h3><p>Dış cephe ısı yalıtım sistemi için gerekli ürünler.</p><a class="more" href="mantolama-malzemeleri.html">Ürün detayları</a>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Mantolama%20%C3%BCr%C3%BCnleri%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="xps">
 <img alt="XPS" loading="lazy" src="fotograflar/xps.webp"/>
 <h3>
         XPS
-       </h3>
+       </h3><p>Ekstrüde polistiren ısı yalıtım levhası.</p><a class="more" href="mantolama-malzemeleri.html">Ürün detayları</a>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20XPS%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="eps">
 <img alt="EPS" loading="lazy" src="fotograflar/eps.webp"/>
 <h3>
         EPS
-       </h3>
+       </h3><p>Genleştirilmiş polistiren ısı yalıtım levhası.</p><a class="more" href="mantolama-malzemeleri.html">Ürün detayları</a>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20EPS%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Betopan levha ortak ürün görseli" height="900" loading="lazy" src="fotograflar/betopan.webp" width="1200"/>
+<article class="product" id="8-mm-betopan">
+<img alt="8 mm Betopan" height="900" loading="lazy" src="fotograflar/betopan.webp" width="1200"/>
 <h3>
         8 mm Betopan
-       </h3>
+       </h3><p>8 mm çimento esaslı ahşap yongalı levha.</p><a class="more" href="betopan.html">Ürün detayları</a>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%208%20mm%20Betopan%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Betopan levha ortak ürün görseli" height="900" loading="lazy" src="fotograflar/betopan.webp" width="1200"/>
+<article class="product" id="10-mm-betopan">
+<img alt="10 mm Betopan" height="900" loading="lazy" src="fotograflar/betopan.webp" width="1200"/>
 <h3>
         10 mm Betopan
-       </h3>
+       </h3><p>10 mm çimento esaslı ahşap yongalı levha.</p><a class="more" href="betopan.html">Ürün detayları</a>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%2010%20mm%20Betopan%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Betopan levha ortak ürün görseli" height="900" loading="lazy" src="fotograflar/betopan.webp" width="1200"/>
+<article class="product" id="12-mm-betopan">
+<img alt="12 mm Betopan" height="900" loading="lazy" src="fotograflar/betopan.webp" width="1200"/>
 <h3>
         12 mm Betopan
-       </h3>
+       </h3><p>12 mm çimento esaslı ahşap yongalı levha.</p><a class="more" href="betopan.html">Ürün detayları</a>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%2012%20mm%20Betopan%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-</div>
+<article class="product" id="boardex-dis-cephe-levhasi"><img alt="BoardeX dış cephe levhası" loading="lazy" src="fotograflar/boardex.webp"/><h3>BoardeX dış cephe levhası</h3><p>Dış cephe kuru yapı sistemlerinde kullanılan cam elyaf şilte kaplı alçı levha.</p><a class="more" href="boardex.html">Ürün detayları</a><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20BoardeX%20d%C4%B1%C5%9F%20cephe%20levhas%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div>
 </details>
-<details>
+<a class="more" href="yapi-kimyasallari-boya.html">Yapı kimyasalları – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Yapı kimyasalları" loading="lazy" src="fotograflar/3173.webp"/>
 <div>
@@ -515,36 +487,36 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
-<img alt="Kalekim temsili görsel" loading="lazy" src="fotograflar/kalekim.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="kalekim">
+<img alt="Kalekim" loading="lazy" src="fotograflar/kalekim.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Kalekim
-       </h3>
+       </h3><p>Kalekim markalı yapı kimyasalları; uygulamaya uygun ürün kodunu belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kalekim%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="yapi-kimyasallari">
 <img alt="Yapı kimyasalları" loading="lazy" src="fotograflar/yapi-kimyasallari.webp"/>
 <h3>
         Yapı kimyasalları
-       </h3>
+       </h3><p>Yapıştırıcı, harç ve diğer uygulama kimyasalları için ihtiyacınızı belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Yap%C4%B1%20kimyasallar%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="toptan-boya">
 <img alt="Toptan boya" loading="lazy" src="fotograflar/boya.webp"/>
 <h3>
         Toptan boya
-       </h3>
+       </h3><p>İç veya dış cephe boya ihtiyacı için tür, renk ve miktar belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Toptan%20boya%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="bahce-topragi.html">Bahçe ve gübreli toprak – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Bahçe ve gübreli toprak" loading="lazy" src="fotograflar/bahce-topragi.webp"/>
 <div>
@@ -555,27 +527,27 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
+<article class="product" id="bahce-topragi">
 <img alt="Bahçe toprağı" loading="lazy" src="fotograflar/bahce-topragi.webp"/>
 <h3>
         Bahçe toprağı
-       </h3>
+       </h3><p>Bahçe ve peyzaj düzenlemesi için toprak.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Bah%C3%A7e%20topra%C4%9F%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="gubreli-toprak">
 <img alt="Gübreli toprak" loading="lazy" src="fotograflar/gubreli-toprak.webp"/>
 <h3>
         Gübreli toprak
-       </h3>
+       </h3><p>Bitkilendirme ihtiyaçları için gübre katkılı toprak; içeriği teyit edin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20G%C3%BCbreli%20toprak%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="dogal-tas-cakil.html">Doğal taş ve dekoratif çakıl – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Doğal taş ve dekoratif çakıl" loading="lazy" src="fotograflar/beyaz-dolomit.webp"/>
 <div>
@@ -586,27 +558,27 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
+<article class="product" id="beyaz-dolomit">
 <img alt="Beyaz dolomit" loading="lazy" src="fotograflar/beyaz-dolomit.webp"/>
 <h3>
         Beyaz dolomit
-       </h3>
+       </h3><p>Beyaz renkli dekoratif dolomit taşı.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Beyaz%20dolomit%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="cakil-tasi">
 <img alt="Çakıl taşı" loading="lazy" src="fotograflar/cakil-tasi.webp"/>
 <h3>
         Çakıl taşı
-       </h3>
+       </h3><p>Peyzaj ve dekoratif düzenlemelerde kullanılan çakıl.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87ak%C4%B1l%20ta%C5%9F%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="demir-celik-kaynak.html">Demir, Çelik ve Kaynak Malzemeleri – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Demir, Çelik ve Kaynak Malzemeleri" loading="lazy" src="fotograflar/celik-hasir.webp"/>
 <div>
@@ -617,198 +589,198 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
+<article class="product" id="cesan-demir-celik-hasir">
 <img alt="Çesan demir (çelik hasır)" loading="lazy" src="fotograflar/celik-hasir.webp"/>
 <h3>
         Çesan demir (çelik hasır)
-       </h3>
+       </h3><p>Betonarme uygulamalarında kullanılan çelik hasır; göz ve tel ölçüsü projeye göre seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87esan%20demir%20%28%C3%A7elik%20has%C4%B1r%29%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="nervurlu-insaat-demiri">
 <img alt="Nervürlü inşaat demiri" loading="lazy" src="fotograflar/nervurlu-insaat-demiri.webp"/>
 <h3>
         Nervürlü inşaat demiri
-       </h3>
+       </h3><p>Betonarme donatısı için nervürlü çelik çubuk; çap ve sınıf projeye göre belirlenir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Nerv%C3%BCrl%C3%BC%20in%C5%9Faat%20demiri%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="boyali-kutu-profil">
 <img alt="Boyalı kutu profil" loading="lazy" src="fotograflar/kutu-profil.webp"/>
 <h3>
         Boyalı kutu profil
-       </h3>
+       </h3><p>Boyalı kutu kesitli metal profil; kesit ve et kalınlığını belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Boyal%C4%B1%20kutu%20profil%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="npi-demir-profil">
 <img alt="NPI demir profil" loading="lazy" src="fotograflar/npi-profil.webp"/>
 <h3>
         NPI demir profil
-       </h3>
+       </h3><p>I kesitli NPI çelik profil; kesit ölçüsüyle teklif alın.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20NPI%20demir%20profil%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="npu-demir-profil">
 <img alt="NPU demir profil" loading="lazy" src="fotograflar/npu-profil.webp"/>
 <h3>
         NPU demir profil
-       </h3>
+       </h3><p>U kesitli NPU çelik profil; kesit ölçüsüyle teklif alın.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20NPU%20demir%20profil%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Karbosan 115 mm metal kesme taşı temsili görsel" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="karbosan-115-mm-metal-kesme-tasi">
+<img alt="Karbosan 115 mm metal kesme taşı" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Karbosan 115 mm metal kesme taşı
-       </h3>
+       </h3><p>115 mm çaplı metal kesme diski; makine ve devir uyumu kontrol edilmelidir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Karbosan%20115%20mm%20metal%20kesme%20ta%C5%9F%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Karbosan 125 mm metal kesme taşı temsili görsel" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="karbosan-125-mm-metal-kesme-tasi">
+<img alt="Karbosan 125 mm metal kesme taşı" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Karbosan 125 mm metal kesme taşı
-       </h3>
+       </h3><p>125 mm çaplı metal kesme diski; makine ve devir uyumu kontrol edilmelidir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Karbosan%20125%20mm%20metal%20kesme%20ta%C5%9F%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Karbosan 180 mm metal kesme taşı temsili görsel" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="karbosan-180-mm-metal-kesme-tasi">
+<img alt="Karbosan 180 mm metal kesme taşı" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Karbosan 180 mm metal kesme taşı
-       </h3>
+       </h3><p>180 mm çaplı metal kesme diski; makine ve devir uyumu kontrol edilmelidir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Karbosan%20180%20mm%20metal%20kesme%20ta%C5%9F%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Karbosan 230 mm metal kesme taşı temsili görsel" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="karbosan-230-mm-metal-kesme-tasi">
+<img alt="Karbosan 230 mm metal kesme taşı" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Karbosan 230 mm metal kesme taşı
-       </h3>
+       </h3><p>230 mm çaplı metal kesme diski; makine ve devir uyumu kontrol edilmelidir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Karbosan%20230%20mm%20metal%20kesme%20ta%C5%9F%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Karbosan 355 mm metal kesme taşı temsili görsel" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="karbosan-355-mm-metal-kesme-tasi">
+<img alt="Karbosan 355 mm metal kesme taşı" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Karbosan 355 mm metal kesme taşı
-       </h3>
+       </h3><p>355 mm çaplı metal kesme diski; makine ve devir uyumu kontrol edilmelidir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Karbosan%20355%20mm%20metal%20kesme%20ta%C5%9F%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Karbosan INOX kesme taşı temsili görsel" loading="lazy" src="fotograflar/karbosan-inox.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="karbosan-inox-kesme-tasi">
+<img alt="Karbosan INOX kesme taşı" loading="lazy" src="fotograflar/karbosan-inox.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Karbosan INOX kesme taşı
-       </h3>
+       </h3><p>Paslanmaz çelik kesimi için INOX disk; ürün kodunu teyit edin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Karbosan%20INOX%20kesme%20ta%C5%9F%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Karbosan Metal taşlama taşı temsili görsel" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="karbosan-metal-taslama-tasi">
+<img alt="Karbosan Metal taşlama taşı" loading="lazy" src="fotograflar/karbosan-metal.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Karbosan Metal taşlama taşı
-       </h3>
+       </h3><p>Metal yüzey taşlama için disk; makine uyumu kontrol edilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Karbosan%20Metal%20ta%C5%9Flama%20ta%C5%9F%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Karbosan Flap disk zımpara temsili görsel" loading="lazy" src="fotograflar/flap-disk.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="karbosan-flap-disk-zimpara">
+<img alt="Karbosan Flap disk zımpara" loading="lazy" src="fotograflar/flap-disk.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Karbosan Flap disk zımpara
-       </h3>
+       </h3><p>Metal yüzey zımparalama için flap disk; kum numarasını belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Karbosan%20Flap%20disk%20z%C4%B1mpara%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Oerlikon 2,50 mm rutil elektrot temsili görsel" loading="lazy" src="fotograflar/bazik-elektrot.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="oerlikon-2-50-mm-rutil-elektrot">
+<img alt="Oerlikon 2,50 mm rutil elektrot" loading="lazy" src="fotograflar/bazik-elektrot.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Oerlikon 2,50 mm rutil elektrot
-       </h3>
+       </h3><p>Oerlikon 2,50 mm rutil örtülü kaynak elektrodu; kaynak prosedürüne uygun ürün seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Oerlikon%202%2C50%20mm%20rutil%20elektrot%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Oerlikon 3,25 mm rutil elektrot temsili görsel" loading="lazy" src="fotograflar/bazik-elektrot.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="oerlikon-3-25-mm-rutil-elektrot">
+<img alt="Oerlikon 3,25 mm rutil elektrot" loading="lazy" src="fotograflar/bazik-elektrot.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Oerlikon 3,25 mm rutil elektrot
-       </h3>
+       </h3><p>Oerlikon 3,25 mm rutil örtülü kaynak elektrodu; kaynak prosedürüne uygun ürün seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Oerlikon%203%2C25%20mm%20rutil%20elektrot%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="oerlikon-2-50-mm-bazik-elektrot">
 <img alt="Oerlikon 2,50 mm bazik elektrot" loading="lazy" src="fotograflar/bazik-elektrot.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Oerlikon 2,50 mm bazik elektrot
-       </h3>
+       </h3><p>Oerlikon 2,50 mm bazik örtülü kaynak elektrodu; kaynak prosedürüne uygun ürün seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Oerlikon%202%2C50%20mm%20bazik%20elektrot%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="oerlikon-3-25-mm-bazik-elektrot">
 <img alt="Oerlikon 3,25 mm bazik elektrot" loading="lazy" src="fotograflar/bazik-elektrot.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Oerlikon 3,25 mm bazik elektrot
-       </h3>
+       </h3><p>Oerlikon 3,25 mm bazik örtülü kaynak elektrodu; kaynak prosedürüne uygun ürün seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Oerlikon%203%2C25%20mm%20bazik%20elektrot%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Magmaweld 2,50 mm rutil elektrot temsili görsel" loading="lazy" src="fotograflar/magmaweld.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="magmaweld-2-50-mm-rutil-elektrot">
+<img alt="Magmaweld 2,50 mm rutil elektrot" loading="lazy" src="fotograflar/magmaweld.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Magmaweld 2,50 mm rutil elektrot
-       </h3>
+       </h3><p>Magmaweld 2,50 mm rutil örtülü kaynak elektrodu; kaynak prosedürüne uygun ürün seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Magmaweld%202%2C50%20mm%20rutil%20elektrot%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
-<img alt="Magmaweld 3,25 mm rutil elektrot temsili görsel" loading="lazy" src="fotograflar/magmaweld.webp"/><small>Temsili / ortak ürün görseli</small>
+<article class="product" id="magmaweld-3-25-mm-rutil-elektrot">
+<img alt="Magmaweld 3,25 mm rutil elektrot" loading="lazy" src="fotograflar/magmaweld.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Magmaweld 3,25 mm rutil elektrot
-       </h3>
+       </h3><p>Magmaweld 3,25 mm rutil örtülü kaynak elektrodu; kaynak prosedürüne uygun ürün seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Magmaweld%203%2C25%20mm%20rutil%20elektrot%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="magmaweld-2-50-mm-bazik-elektrot">
 <img alt="Magmaweld 2,50 mm bazik elektrot" loading="lazy" src="fotograflar/bazik-elektrot.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Magmaweld 2,50 mm bazik elektrot
-       </h3>
+       </h3><p>Magmaweld 2,50 mm bazik örtülü kaynak elektrodu; kaynak prosedürüne uygun ürün seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Magmaweld%202%2C50%20mm%20bazik%20elektrot%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="magmaweld-3-25-mm-bazik-elektrot">
 <img alt="Magmaweld 3,25 mm bazik elektrot" loading="lazy" src="fotograflar/bazik-elektrot.webp"/><small>Temsili / ortak ürün görseli</small>
 <h3>
         Magmaweld 3,25 mm bazik elektrot
-       </h3>
+       </h3><p>Magmaweld 3,25 mm bazik örtülü kaynak elektrodu; kaynak prosedürüne uygun ürün seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Magmaweld%203%2C25%20mm%20bazik%20elektrot%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="cim-cit.html">Çim Çit ve Bağlantı Elemanları – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Çim Çit ve Bağlantı Elemanları" loading="lazy" src="fotograflar/cim-cit.webp"/>
 <div>
@@ -819,54 +791,54 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
+<article class="product" id="1-m-cim-cit">
 <img alt="1 m çim çit" loading="lazy" src="fotograflar/cim-cit.webp"/>
 <h3>
         1 m çim çit
-       </h3>
+       </h3><p>1 metre yüksekliğinde çim görünümlü çit; toplam uzunluğu belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%201%20m%20%C3%A7im%20%C3%A7it%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="1-20-m-cim-cit">
 <img alt="1,20 m çim çit" loading="lazy" src="fotograflar/cim-cit.webp"/>
 <h3>
         1,20 m çim çit
-       </h3>
+       </h3><p>1,20 metre yüksekliğinde çim görünümlü çit; toplam uzunluğu belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%201%2C20%20m%20%C3%A7im%20%C3%A7it%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="1-50-m-cim-cit">
 <img alt="1,50 m çim çit" loading="lazy" src="fotograflar/cim-cit.webp"/>
 <h3>
         1,50 m çim çit
-       </h3>
+       </h3><p>1,50 metre yüksekliğinde çim görünümlü çit; toplam uzunluğu belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%201%2C50%20m%20%C3%A7im%20%C3%A7it%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="2-m-cim-cit">
 <img alt="2 m çim çit" loading="lazy" src="fotograflar/cim-cit.webp"/>
 <h3>
         2 m çim çit
-       </h3>
+       </h3><p>2 metre yüksekliğinde çim görünümlü çit; toplam uzunluğu belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%202%20m%20%C3%A7im%20%C3%A7it%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="cim-cit-baglanti-elemanlari">
 <img alt="Çim çit bağlantı elemanları" loading="lazy" src="fotograflar/cim-cit-baglanti-malzemeleri.webp"/>
 <h3>
         Çim çit bağlantı elemanları
-       </h3>
+       </h3><p>Çim çit montajı için bağlantı parçaları; sistem uyumunu belirtin.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87im%20%C3%A7it%20ba%C4%9Flant%C4%B1%20elemanlar%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="cati-malzemeleri.html">Çatı ve Çatı Kaplama Ürünleri – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Çatı ve Çatı Kaplama Ürünleri" loading="lazy" src="fotograflar/sandvic-panel.webp"/>
 <div>
@@ -877,45 +849,45 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
+<article class="product" id="sandvic-panel">
 <img alt="Sandviç panel" loading="lazy" src="fotograflar/sandvic-panel.webp"/>
 <h3>
         Sandviç panel
-       </h3>
+       </h3><p>Metal yüzeyli yalıtımlı panel; kalınlık ve uzunluk seçilir.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Sandvi%C3%A7%20panel%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="kiremit">
 <img alt="Kiremit" loading="lazy" src="fotograflar/kiremit.webp"/>
 <h3>
         Kiremit
-       </h3>
+       </h3><p>Çatı kaplama kiremidi; model, ölçü ve adet belirtin.</p><a class="more" href="kiremit.html">Ürün detayları</a>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kiremit%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="kirmizi-onduline-levha">
 <img alt="Kırmızı Onduline levha" loading="lazy" src="fotograflar/onduline.webp"/>
 <h3>
         Kırmızı Onduline levha
-       </h3>
+       </h3><p>Kırmızı Onduline oluklu çatı kaplama levhası.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20K%C4%B1rm%C4%B1z%C4%B1%20Onduline%20levha%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="seffaf-oluklu-cati-levhasi">
 <img alt="Şeffaf oluklu çatı levhası" loading="lazy" src="fotograflar/seffaf-oluklu-levha.webp"/>
 <h3>
         Şeffaf oluklu çatı levhası
-       </h3>
+       </h3><p>Gün ışığı geçişi istenen çatı alanları için şeffaf oluklu levha.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C5%9Eeffaf%20oluklu%20%C3%A7at%C4%B1%20levhas%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details>
+<a class="more" href="kereste-ahsap.html">Kereste ve Ahşap Ürünleri – tüm ürünleri inceleyin</a><details>
 <summary>
 <img alt="Kereste ve Ahşap Ürünleri" loading="lazy" src="fotograflar/kereste.webp"/>
 <div>
@@ -926,72 +898,72 @@
 </div>
 </summary>
 <div class="products">
-<article class="product">
+<article class="product" id="insaat-kerestesi">
 <img alt="İnşaat kerestesi" loading="lazy" src="fotograflar/kereste.webp"/>
 <h3>
         İnşaat kerestesi
-       </h3>
+       </h3><p>Şantiye ve kalıp işlerinde kullanılan ahşap kereste.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C4%B0n%C5%9Faat%20kerestesi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="kalip-tahtasi">
 <img alt="Kalıp tahtası" loading="lazy" src="fotograflar/2-5x10-tahta.webp"/>
 <h3>
         Kalıp tahtası
-       </h3>
+       </h3><p>Beton kalıp işlerinde kullanılan ahşap tahta.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kal%C4%B1p%20tahtas%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="510-kereste">
 <img alt="5×10 kereste" loading="lazy" src="fotograflar/kereste.webp"/>
 <h3>
         5×10 kereste
-       </h3>
+       </h3><p>5×10 kesitli kereste; uzunluk ve adet bilgisiyle teklif alın.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%205%C3%9710%20kereste%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="1010-kereste">
 <img alt="10×10 kereste" loading="lazy" src="fotograflar/kereste.webp"/>
 <h3>
         10×10 kereste
-       </h3>
+       </h3><p>10×10 kesitli kereste; uzunluk ve adet bilgisiyle teklif alın.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%2010%C3%9710%20kereste%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="55-kereste">
 <img alt="5×5 kereste" loading="lazy" src="fotograflar/5x5-cita.webp"/>
 <h3>
         5×5 kereste
-       </h3>
+       </h3><p>5×5 kesitli kereste; uzunluk ve adet bilgisiyle teklif alın.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%205%C3%975%20kereste%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="2-510-kereste">
 <img alt="2,5×10 kereste" loading="lazy" src="fotograflar/2-5x10-tahta.webp"/>
 <h3>
         2,5×10 kereste
-       </h3>
+       </h3><p>2,5×10 kesitli kereste; uzunluk ve adet bilgisiyle teklif alın.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%202%2C5%C3%9710%20kereste%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
-<article class="product">
+<article class="product" id="plywood-filmli-kontrplak">
 <img alt="Plywood (filmli kontrplak)" loading="lazy" src="fotograflar/plywood.webp"/>
 <h3>
         Plywood (filmli kontrplak)
-       </h3>
+       </h3><p>Film kaplı kontrplak; beton kalıp uygulamalarında kullanılır.</p>
 <a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Plywood%20%28filmli%20kontrplak%29%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">
         WhatsApp fiyat alın
        </a>
 </article>
 </div>
 </details>
-<details><summary><img alt="Koruyucu ve ambalaj malzemeleri" loading="lazy" src="fotograflar/oluklu-karton.webp"/><div><h2>Koruyucu ve ambalaj malzemeleri</h2><small>3 ürün</small></div></summary><div class="products"><article class="product"><img alt="Oluklu karton temsili ürün görseli" loading="lazy" src="fotograflar/oluklu-karton.webp"/><h3>Oluklu karton</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Oluklu%20karton%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="İnşaat naylonu" loading="lazy" src="fotograflar/insaat-naylonu.webp"/><h3>İnşaat naylonu</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C4%B0n%C5%9Faat%20naylonu%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="İskele filesi" loading="lazy" src="fotograflar/iskele-filesi.webp"/><h3>İskele filesi</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C4%B0skele%20filesi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div></details><details><summary><img alt="Tesisat malzemeleri" loading="lazy" src="fotograflar/kalde-boru.webp"/><div><h2>Tesisat malzemeleri</h2><small>2 ürün</small></div></summary><div class="products"><article class="product"><img alt="Kalde boru temsili ürün görseli" loading="lazy" src="fotograflar/kalde-boru.webp"/><h3>Kalde boru</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kalde%20boru%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Fırat boru temsili ürün görseli" loading="lazy" src="fotograflar/firat-boru.webp"/><h3>Fırat boru</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20F%C4%B1rat%20boru%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div></details><details><summary><img alt="Demir ve kalıp malzemeleri" loading="lazy" src="fotograflar/insaat-civisi.webp"/><div><h2>Demir ve kalıp malzemeleri</h2><small>5 ürün</small></div></summary><div class="products"><article class="product"><img alt="İnşaat çivisi" loading="lazy" src="fotograflar/insaat-civisi.webp"/><h3>İnşaat çivisi</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C4%B0n%C5%9Faat%20%C3%A7ivisi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Bağlama teli" loading="lazy" src="fotograflar/baglama-teli.webp"/><h3>Bağlama teli</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Ba%C4%9Flama%20teli%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Çiroz" loading="lazy" src="fotograflar/ciroz.webp"/><h3>Çiroz</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87iroz%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Paspayı" loading="lazy" src="fotograflar/paspayi.webp"/><h3>Paspayı</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Paspay%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Çiroz makinesi" loading="lazy" src="fotograflar/ciroz-makinesi.webp"/><h3>Çiroz makinesi</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87iroz%20makinesi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div></details><details><summary><img alt="İnşaat el aletleri" loading="lazy" src="fotograflar/el-arabasi.webp"/><div><h2>İnşaat el aletleri</h2><small>10 ürün</small></div></summary><div class="products"><article class="product"><img alt="El arabası" loading="lazy" src="fotograflar/el-arabasi.webp"/><h3>El arabası</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20El%20arabas%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Kürek" loading="lazy" src="fotograflar/kurek.webp"/><h3>Kürek</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20K%C3%BCrek%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Kazma" loading="lazy" src="fotograflar/kazma.webp"/><h3>Kazma</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kazma%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Balyoz" loading="lazy" src="fotograflar/balyoz.webp"/><h3>Balyoz</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Balyoz%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Keser" loading="lazy" src="fotograflar/keser.webp"/><h3>Keser</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Keser%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Çekiç" loading="lazy" src="fotograflar/cekic.webp"/><h3>Çekiç</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87eki%C3%A7%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Mala" loading="lazy" src="fotograflar/mala.webp"/><h3>Mala</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Mala%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Sıva malası" loading="lazy" src="fotograflar/siva-malasi.webp"/><h3>Sıva malası</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20S%C4%B1va%20malas%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="İnşaat kovası" loading="lazy" src="fotograflar/insaat-kovasi.webp"/><h3>İnşaat kovası</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C4%B0n%C5%9Faat%20kovas%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product"><img alt="Harç teknesi" loading="lazy" src="fotograflar/harc-teknesi.webp"/><h3>Harç teknesi</h3><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Har%C3%A7%20teknesi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div></details></div>
+<a class="more" href="koruyucu-ambalaj.html">Koruyucu ve ambalaj malzemeleri – tüm ürünleri inceleyin</a><details><summary><img alt="Koruyucu ve ambalaj malzemeleri" loading="lazy" src="fotograflar/oluklu-karton.webp"/><div><h2>Koruyucu ve ambalaj malzemeleri</h2><small>3 ürün</small></div></summary><div class="products"><article class="product" id="oluklu-karton"><img alt="Oluklu karton" loading="lazy" src="fotograflar/oluklu-karton.webp"/><h3>Oluklu karton</h3><p>Yüzey koruma ve ambalaj için oluklu karton.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Oluklu%20karton%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="insaat-naylonu"><img alt="İnşaat naylonu" loading="lazy" src="fotograflar/insaat-naylonu.webp"/><h3>İnşaat naylonu</h3><p>Şantiye yüzeylerini örtmek için plastik örtü.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C4%B0n%C5%9Faat%20naylonu%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="iskele-filesi"><img alt="İskele filesi" loading="lazy" src="fotograflar/iskele-filesi.webp"/><h3>İskele filesi</h3><p>İskele çevresinde kullanılan file; güvenlik sisteminin yerine geçmez.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C4%B0skele%20filesi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div></details><a class="more" href="tesisat-malzemeleri.html">Tesisat malzemeleri – tüm ürünleri inceleyin</a><details><summary><img alt="Tesisat malzemeleri" loading="lazy" src="fotograflar/kalde-boru.webp"/><div><h2>Tesisat malzemeleri</h2><small>2 ürün</small></div></summary><div class="products"><article class="product" id="kalde-boru"><img alt="Kalde boru" loading="lazy" src="fotograflar/kalde-boru.webp"/><h3>Kalde boru</h3><p>Kalde marka tesisat boruları; çap ve boru türünü belirtin.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kalde%20boru%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="firat-boru"><img alt="Fırat boru" loading="lazy" src="fotograflar/firat-boru.webp"/><h3>Fırat boru</h3><p>Fırat marka tesisat boruları; çap ve boru türünü belirtin.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20F%C4%B1rat%20boru%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div></details><a class="more" href="demir-kalip-malzemeleri.html">Demir ve kalıp malzemeleri – tüm ürünleri inceleyin</a><details><summary><img alt="Demir ve kalıp malzemeleri" loading="lazy" src="fotograflar/insaat-civisi.webp"/><div><h2>Demir ve kalıp malzemeleri</h2><small>5 ürün</small></div></summary><div class="products"><article class="product" id="insaat-civisi"><img alt="İnşaat çivisi" loading="lazy" src="fotograflar/insaat-civisi.webp"/><h3>İnşaat çivisi</h3><p>Ahşap ve kalıp işlerinde kullanılan çivi; boy ve miktar belirtin.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C4%B0n%C5%9Faat%20%C3%A7ivisi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="baglama-teli"><img alt="Bağlama teli" loading="lazy" src="fotograflar/baglama-teli.webp"/><h3>Bağlama teli</h3><p>Donatı bağlama işlerinde kullanılan tel.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Ba%C4%9Flama%20teli%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="ciroz"><img alt="Çiroz" loading="lazy" src="fotograflar/ciroz.webp"/><h3>Çiroz</h3><p>Kalıp sistemlerinde kullanılan çiroz; ölçü ve sistem uyumu önemlidir.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87iroz%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="paspayi"><img alt="Paspayı" loading="lazy" src="fotograflar/paspayi.webp"/><h3>Paspayı</h3><p>Donatı beton örtüsü mesafesini korumaya yardımcı paspayı; ölçü projeye göre seçilir.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Paspay%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="ciroz-makinesi"><img alt="Çiroz makinesi" loading="lazy" src="fotograflar/ciroz-makinesi.webp"/><h3>Çiroz makinesi</h3><p>Çiroz işlemleri için kullanılan el aleti; model ve uyumu teyit edin.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87iroz%20makinesi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div></details><a class="more" href="insaat-el-aletleri.html">İnşaat el aletleri – tüm ürünleri inceleyin</a><details><summary><img alt="İnşaat el aletleri" loading="lazy" src="fotograflar/el-arabasi.webp"/><div><h2>İnşaat el aletleri</h2><small>10 ürün</small></div></summary><div class="products"><article class="product" id="el-arabasi"><img alt="El arabası" loading="lazy" src="fotograflar/el-arabasi.webp"/><h3>El arabası</h3><p>Şantiyede malzeme taşımak için el arabası.</p><a class="more" href="el-arabasi.html">Ürün detayları</a><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20El%20arabas%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="kurek"><img alt="Kürek" loading="lazy" src="fotograflar/kurek.webp"/><h3>Kürek</h3><p>Kum, toprak ve benzeri malzemelerin aktarılması için kürek.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20K%C3%BCrek%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="kazma"><img alt="Kazma" loading="lazy" src="fotograflar/kazma.webp"/><h3>Kazma</h3><p>Toprak ve zemin işlerinde kullanılan kazma.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Kazma%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="balyoz"><img alt="Balyoz" loading="lazy" src="fotograflar/balyoz.webp"/><h3>Balyoz</h3><p>Ağır vurma işlerinde kullanılan balyoz.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Balyoz%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="keser"><img alt="Keser" loading="lazy" src="fotograflar/keser.webp"/><h3>Keser</h3><p>Ahşap ve kalıp işlerinde kullanılan keser.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Keser%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="cekic"><img alt="Çekiç" loading="lazy" src="fotograflar/cekic.webp"/><h3>Çekiç</h3><p>Çivi çakma ve genel şantiye işleri için çekiç.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C3%87eki%C3%A7%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="mala"><img alt="Mala" loading="lazy" src="fotograflar/mala.webp"/><h3>Mala</h3><p>Harç uygulama ve yüzey düzeltme için mala.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Mala%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="siva-malasi"><img alt="Sıva malası" loading="lazy" src="fotograflar/siva-malasi.webp"/><h3>Sıva malası</h3><p>Sıva uygulama ve yüzey düzeltme için sıva malası.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20S%C4%B1va%20malas%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="insaat-kovasi"><img alt="İnşaat kovası" loading="lazy" src="fotograflar/insaat-kovasi.webp"/><h3>İnşaat kovası</h3><p>Harç ve malzeme taşımak için inşaat kovası.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20%C4%B0n%C5%9Faat%20kovas%C4%B1%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article><article class="product" id="harc-teknesi"><img alt="Harç teknesi" loading="lazy" src="fotograflar/harc-teknesi.webp"/><h3>Harç teknesi</h3><p>Harç hazırlama ve taşıma için tekne.</p><a class="btn" href="https://wa.me/905454932826?text=Merhaba%2C%20Har%C3%A7%20teknesi%20i%C3%A7in%20fiyat%20teklifi%20almak%20istiyorum.">WhatsApp fiyat alın</a></article></div></details></div>
 </main>
 <footer>
 <strong>
