@@ -95,5 +95,7 @@ document.addEventListener('click', function (e) {
     window.gtag('event', 'whatsapp_click');
   } else if (/^tel:/i.test(href)) {
     window.gtag('event', 'phone_click');
+  } else if (/katalog[^/]*\.pdf(?:[?#]|$)/i.test(href)) {
+    window.gtag('event', 'catalog_download');
   }
 });
