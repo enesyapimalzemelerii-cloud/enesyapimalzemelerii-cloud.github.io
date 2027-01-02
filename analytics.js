@@ -93,6 +93,8 @@ document.addEventListener('click', function (e) {
 
   if (/wa\.me\/|api\.whatsapp\.com\/|whatsapp:\/\//i.test(href)) {
     window.gtag('event', 'whatsapp_click');
+  } else if (/^mailto:/i.test(href)) {
+    window.gtag('event', 'email_click');
   } else if (/^tel:/i.test(href)) {
     window.gtag('event', 'phone_click');
   } else if (/katalog[^/]*\.pdf(?:[?#]|$)/i.test(href)) {
